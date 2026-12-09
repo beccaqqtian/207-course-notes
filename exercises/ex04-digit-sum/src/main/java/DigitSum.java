@@ -24,8 +24,9 @@ public class DigitSum {
         // TODO: complete
 
         int sum = 0;
-        while (n >= 10) {
-            sum += n % 10; //Adding the rightmost (ones digit)
+
+        while (n != 0) {
+            sum += Math.abs(n % 10);
             n = n / 10;
         }
 
